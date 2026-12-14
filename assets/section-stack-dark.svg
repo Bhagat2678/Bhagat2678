@@ -1,0 +1,13 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 44" width="900" height="44" role="img" aria-label="03 // Tech Stack">
+  <defs>
+    <linearGradient id="g-stack-d" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#FF4D2E"/>
+      <stop offset="45%" stop-color="#FF8A3D" stop-opacity="0.7"/>
+      <stop offset="100%" stop-color="#2DD4BF" stop-opacity="0.15"/>
+    </linearGradient>
+  </defs>
+  <rect x="0" y="6" width="4" height="24" rx="2" fill="#FF4D2E"/>
+  <text x="16" y="24" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" font-weight="700" letter-spacing="2.4" fill="#FF4D2E">03 //</text>
+  <text x="74" y="25" font-family="'Segoe UI', system-ui, -apple-system, sans-serif" font-size="22" font-weight="800" letter-spacing="-0.4" fill="#F4F1EA">Tech Stack</text>
+  <rect x="0" y="39" width="900" height="1.5" fill="url(#g-stack-d)"/>
+</svg>
