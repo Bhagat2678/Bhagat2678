@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" width="1200" height="320" role="img" aria-label="Bhagat K S — Creative Systems & AI Engineer">
+  <defs>
+    <pattern id="grid-light" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#111114" stroke-opacity="0.065" stroke-width="1"/>
+    </pattern>
+    <radialGradient id="glow-light" cx="78%" cy="42%" r="48%">
+      <stop offset="0%" stop-color="#C93216" stop-opacity="0.16"/>
+      <stop offset="55%" stop-color="#0F766E" stop-opacity="0.06"/>
+      <stop offset="100%" stop-color="#F5F2EB" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="wave-stroke-light" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#111114" stop-opacity="0.10"/>
+      <stop offset="55%" stop-color="#C93216" stop-opacity="0.60"/>
+      <stop offset="100%" stop-color="#0F766E" stop-opacity="0.50"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1200" height="320" rx="18" fill="#F5F2EB"/>
+  <rect width="1200" height="320" rx="18" fill="url(#grid-light)"/>
+  <rect width="1200" height="320" rx="18" fill="url(#glow-light)"/>
+  <rect x="0.75" y="0.75" width="1198.5" height="318.5" rx="17.25" fill="none" stroke="#111114" stroke-opacity="0.14" stroke-width="1.5"/>
+
+  <!-- Topographic signal waves on the right -->
+  <g fill="none" stroke="url(#wave-stroke-light)" stroke-width="1.25">
+    <path d="M 620 265 Q 720 190 830 225 T 1040 165 T 1185 190"/>
+    <path d="M 600 235 Q 715 155 835 195 T 1050 130 T 1185 158" opacity="0.82"/>
+    <path d="M 590 205 Q 710 120 840 165 T 1060 96 T 1185 126" opacity="0.65"/>
+    <path d="M 620 175 Q 730 92 850 135 T 1070 68 T 1185 95" opacity="0.48"/>
+    <path d="M 660 145 Q 765 70 870 105 T 1085 45 T 1185 68" opacity="0.32"/>
+  </g>
+
+  <!-- Telemetry nodes -->
+  <g>
+    <circle cx="835" cy="195" r="4" fill="#C93216"/>
+    <circle cx="835" cy="195" r="10" fill="none" stroke="#C93216" stroke-opacity="0.45" stroke-width="1.2"/>
+    <circle cx="1050" cy="130" r="3.5" fill="#0F766E"/>
+    <circle cx="1050" cy="130" r="9" fill="none" stroke="#0F766E" stroke-opacity="0.4" stroke-width="1.2"/>
+    <circle cx="945" cy="158" r="2.5" fill="#111114" fill-opacity="0.7"/>
+  </g>
+
+  <!-- Top telemetry bar -->
+  <g font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" letter-spacing="2.2">
+    <circle cx="64" cy="54" r="4.5" fill="#0F766E"/>
+    <text x="80" y="58" fill="#111114">BHAGAT // KS</text>
+    <text x="232" y="58" fill="#66625B">BLR // 12.97°N 77.59°E</text>
+    <text x="1136" y="58" text-anchor="end" fill="#C93216">PORTFOLIO :: LIVE</text>
+  </g>
+
+  <!-- Main studio title -->
+  <text x="60" y="156" font-family="'Segoe UI', system-ui, -apple-system, sans-serif" font-size="76" font-weight="900" letter-spacing="-2.5" fill="#111114">BHAGAT</text>
+  <text x="60" y="222" font-family="'Segoe UI', system-ui, -apple-system, sans-serif" font-size="58" font-weight="900" letter-spacing="2" fill="#C93216">K S</text>
+
+  <!-- Subhead -->
+  <text x="192" y="213" font-family="'Segoe UI', system-ui, -apple-system, sans-serif" font-size="20" font-weight="600" fill="#111114" fill-opacity="0.9">Building intelligent systems from silicon to browser.</text>
+
+  <!-- Bottom discipline strip -->
+  <line x1="60" y1="256" x2="1140" y2="256" stroke="#111114" stroke-opacity="0.12" stroke-width="1"/>
+  <text x="60" y="286" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12.5" letter-spacing="2" fill="#5A5750">AI &amp; ML  //  COMPUTER VISION  //  RUST &amp; C23  //  ROBOTICS  //  FULL-STACK</text>
+  <text x="1140" y="286" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12.5" letter-spacing="1.5" fill="#0F766E">bhagatks.vercel.app</text>
+</svg>
