@@ -122,23 +122,23 @@ Computer Science Engineering student at **DSATM, Bengaluru** (`CGPA 8.7 / 10`), 
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=Bhagat2678&show_icons=true&bg_color=135,09090B,17171C&border_color=FF4D2E&title_color=FF4D2E&text_color=F4F1EA&icon_color=2DD4BF&ring_color=FF4D2E&border_radius=12" />
-  <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api?username=Bhagat2678&show_icons=true&bg_color=135,FFFFFF,F5F2EB&border_color=C93216&title_color=C93216&text_color=111114&icon_color=0F766E&ring_color=C93216&border_radius=12" />
-  <img height="172" alt="Bhagat2678 GitHub Stats" src="https://github-readme-stats.vercel.app/api?username=Bhagat2678&show_icons=true&bg_color=135,09090B,17171C&border_color=FF4D2E&title_color=FF4D2E&text_color=F4F1EA&icon_color=2DD4BF&ring_color=FF4D2E&border_radius=12" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=Bhagat2678&amp;show_icons=true&amp;bg_color=111114&amp;border_color=FF4D2E&amp;title_color=FF4D2E&amp;text_color=F4F1EA&amp;icon_color=2DD4BF&amp;ring_color=FF4D2E&amp;border_radius=12" />
+  <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api?username=Bhagat2678&amp;show_icons=true&amp;bg_color=F5F2EB&amp;border_color=C93216&amp;title_color=C93216&amp;text_color=111114&amp;icon_color=0F766E&amp;ring_color=C93216&amp;border_radius=12" />
+  <img height="172" alt="Bhagat2678 GitHub Stats" src="https://github-readme-stats.vercel.app/api?username=Bhagat2678&amp;show_icons=true&amp;bg_color=111114&amp;border_color=FF4D2E&amp;title_color=FF4D2E&amp;text_color=F4F1EA&amp;icon_color=2DD4BF&amp;ring_color=FF4D2E&amp;border_radius=12" />
 </picture>
 &nbsp;
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=Bhagat2678&layout=compact&bg_color=135,09090B,17171C&border_color=2DD4BF&title_color=2DD4BF&text_color=F4F1EA&border_radius=12" />
-  <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=Bhagat2678&layout=compact&bg_color=135,FFFFFF,F5F2EB&border_color=0F766E&title_color=0F766E&text_color=111114&border_radius=12" />
-  <img height="172" alt="Bhagat2678 Top Languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Bhagat2678&layout=compact&bg_color=135,09090B,17171C&border_color=2DD4BF&title_color=2DD4BF&text_color=F4F1EA&border_radius=12" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=Bhagat2678&amp;layout=compact&amp;bg_color=111114&amp;border_color=2DD4BF&amp;title_color=2DD4BF&amp;text_color=F4F1EA&amp;border_radius=12" />
+  <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=Bhagat2678&amp;layout=compact&amp;bg_color=F5F2EB&amp;border_color=0F766E&amp;title_color=0F766E&amp;text_color=111114&amp;border_radius=12" />
+  <img height="172" alt="Bhagat2678 Top Languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Bhagat2678&amp;layout=compact&amp;bg_color=111114&amp;border_color=2DD4BF&amp;title_color=2DD4BF&amp;text_color=F4F1EA&amp;border_radius=12" />
 </picture>
 
 <br />
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com/?user=Bhagat2678&background=135,09090B,17171C&border=FF4D2E&ring=FF4D2E&fire=FF8A3D&currStreakLabel=2DD4BF&sideLabels=F4F1EA&currStreakNum=FF4D2E&sideNums=F4F1EA&dates=9E9A92&border_radius=12" />
-  <source media="(prefers-color-scheme: light)" srcset="https://streak-stats.demolab.com/?user=Bhagat2678&background=135,FFFFFF,F5F2EB&border=C93216&ring=C93216&fire=EA580C&currStreakLabel=0F766E&sideLabels=111114&currStreakNum=C93216&sideNums=111114&dates=5A5750&border_radius=12" />
-  <img height="164" alt="Bhagat2678 GitHub Streak" src="https://streak-stats.demolab.com/?user=Bhagat2678&background=135,09090B,17171C&border=FF4D2E&ring=FF4D2E&fire=FF8A3D&currStreakLabel=2DD4BF&sideLabels=F4F1EA&currStreakNum=FF4D2E&sideNums=F4F1EA&dates=9E9A92&border_radius=12" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com/?user=Bhagat2678&amp;background=111114&amp;border=FF4D2E&amp;ring=FF4D2E&amp;fire=FF8A3D&amp;currStreakLabel=2DD4BF&amp;sideLabels=F4F1EA&amp;currStreakNum=FF4D2E&amp;sideNums=F4F1EA&amp;dates=9E9A92&amp;border_radius=12" />
+  <source media="(prefers-color-scheme: light)" srcset="https://streak-stats.demolab.com/?user=Bhagat2678&amp;background=F5F2EB&amp;border=C93216&amp;ring=C93216&amp;fire=EA580C&amp;currStreakLabel=0F766E&amp;sideLabels=111114&amp;currStreakNum=C93216&amp;sideNums=111114&amp;dates=5A5750&amp;border_radius=12" />
+  <img height="164" alt="Bhagat2678 GitHub Streak" src="https://streak-stats.demolab.com/?user=Bhagat2678&amp;background=111114&amp;border=FF4D2E&amp;ring=FF4D2E&amp;fire=FF8A3D&amp;currStreakLabel=2DD4BF&amp;sideLabels=F4F1EA&amp;currStreakNum=FF4D2E&amp;sideNums=F4F1EA&amp;dates=9E9A92&amp;border_radius=12" />
 </picture>
 
 </div>
